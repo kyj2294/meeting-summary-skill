@@ -1,0 +1,9 @@
+# 에이전트 도구가 생성하는 세션 캐시
+.omc/
+
+# macOS
+.DS_Store
+
+# npm (이 저장소는 의존성이 없지만, 실수로 커밋되는 것을 방지)
+node_modules/
+package-lock.json

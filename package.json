@@ -1,0 +1,31 @@
+{
+  "name": "meeting-summary-skill",
+  "version": "1.0.0",
+  "description": "회의 메모, 녹취록, 대화 기록을 표준 회의록 형식으로 정리하는 Skill. 원문에 없는 결정사항을 만들지 않는다.",
+  "license": "MIT",
+  "author": "kyj2294",
+  "homepage": "https://github.com/kyj2294/meeting-summary-skill#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kyj2294/meeting-summary-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kyj2294/meeting-summary-skill/issues"
+  },
+  "keywords": [
+    "skill",
+    "agent-skill",
+    "claude",
+    "meeting",
+    "meeting-notes",
+    "meeting-minutes",
+    "summary",
+    "transcript",
+    "korean"
+  ],
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "examples/"
+  ]
+}
